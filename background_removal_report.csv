@@ -1,0 +1,328 @@
+﻿source,output,status,width,height,removed_percent,notes
+.venv\Lib\site-packages\networkx\drawing\tests\baseline\test_display_complex.png,.venv\Lib\site-packages\networkx\drawing\tests\baseline\test_display_complex.png,PROCESSED,800,600,41.1,Outer padding removed; artwork rectangle preserved.
+.venv\Lib\site-packages\networkx\drawing\tests\baseline\test_display_empty_graph.png,.venv\Lib\site-packages\networkx\drawing\tests\baseline\test_display_empty_graph.png,REVIEW,800,600,0.0,Entire image is near white; no changes.
+.venv\Lib\site-packages\networkx\drawing\tests\baseline\test_display_house_with_colors.png,.venv\Lib\site-packages\networkx\drawing\tests\baseline\test_display_house_with_colors.png,PROCESSED,800,600,33.45,Outer padding removed; artwork rectangle preserved.
+.venv\Lib\site-packages\networkx\drawing\tests\baseline\test_display_labels_and_colors.png,.venv\Lib\site-packages\networkx\drawing\tests\baseline\test_display_labels_and_colors.png,PROCESSED,800,600,46.49,Outer padding removed; artwork rectangle preserved.
+.venv\Lib\site-packages\networkx\drawing\tests\baseline\test_display_shortest_path.png,.venv\Lib\site-packages\networkx\drawing\tests\baseline\test_display_shortest_path.png,PROCESSED,800,600,39.92,Outer padding removed; artwork rectangle preserved.
+.venv\Lib\site-packages\networkx\drawing\tests\baseline\test_house_with_colors.png,.venv\Lib\site-packages\networkx\drawing\tests\baseline\test_house_with_colors.png,PROCESSED,800,600,33.48,Outer padding removed; artwork rectangle preserved.
+.venv\Lib\site-packages\scipy\ndimage\tests\dots.png,.venv\Lib\site-packages\scipy\ndimage\tests\dots.png,PROCESSED,420,300,18.18,Outer padding removed; artwork rectangle preserved.
+.venv\Lib\site-packages\skimage\data\astronaut.png,.venv\Lib\site-packages\skimage\data\astronaut.png,REVIEW,512,512,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\brick.png,.venv\Lib\site-packages\skimage\data\brick.png,REVIEW,512,512,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\camera.png,.venv\Lib\site-packages\skimage\data\camera.png,REVIEW,512,512,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\cell.png,.venv\Lib\site-packages\skimage\data\cell.png,REVIEW,550,660,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\chelsea.png,.venv\Lib\site-packages\skimage\data\chelsea.png,REVIEW,451,300,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\chessboard_GRAY.png,.venv\Lib\site-packages\skimage\data\chessboard_GRAY.png,REVIEW,200,200,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\chessboard_RGB.png,.venv\Lib\site-packages\skimage\data\chessboard_RGB.png,REVIEW,200,200,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\clock_motion.png,.venv\Lib\site-packages\skimage\data\clock_motion.png,REVIEW,400,300,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\coffee.png,.venv\Lib\site-packages\skimage\data\coffee.png,REVIEW,600,400,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\coins.png,.venv\Lib\site-packages\skimage\data\coins.png,REVIEW,384,303,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\color.png,.venv\Lib\site-packages\skimage\data\color.png,REVIEW,371,370,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\grass.png,.venv\Lib\site-packages\skimage\data\grass.png,REVIEW,512,512,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\gravel.png,.venv\Lib\site-packages\skimage\data\gravel.png,REVIEW,512,512,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\horse.png,.venv\Lib\site-packages\skimage\data\horse.png,ALREADY_TRANSPARENT,400,328,0.0,Existing transparency preserved.
+.venv\Lib\site-packages\skimage\data\ihc.png,.venv\Lib\site-packages\skimage\data\ihc.png,REVIEW,512,512,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\logo.png,.venv\Lib\site-packages\skimage\data\logo.png,PROCESSED,500,500,7.84,Outer padding removed; artwork rectangle preserved.
+.venv\Lib\site-packages\skimage\data\microaneurysms.png,.venv\Lib\site-packages\skimage\data\microaneurysms.png,REVIEW,102,102,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\moon.png,.venv\Lib\site-packages\skimage\data\moon.png,REVIEW,512,512,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\motorcycle_left.png,.venv\Lib\site-packages\skimage\data\motorcycle_left.png,REVIEW,741,500,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\motorcycle_right.png,.venv\Lib\site-packages\skimage\data\motorcycle_right.png,REVIEW,741,500,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\page.png,.venv\Lib\site-packages\skimage\data\page.png,REVIEW,384,191,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\phantom.png,.venv\Lib\site-packages\skimage\data\phantom.png,REVIEW,400,400,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\text.png,.venv\Lib\site-packages\skimage\data\text.png,REVIEW,448,172,0.0,No clear opposing white margins; kept original.
+094d31b6-b6c3-4518-a9de-9911266e4210\094d31b6-b6c3-4518-a9de-9911266e4210-1.webp,094d31b6-b6c3-4518-a9de-9911266e4210\094d31b6-b6c3-4518-a9de-9911266e4210-1.webp,PROCESSED,1200,1200,41.29,Outer padding removed; artwork rectangle preserved.
+0ada757b-c770-4eb9-972d-41a7f81df692\0ada757b-c770-4eb9-972d-41a7f81df692-1.webp,0ada757b-c770-4eb9-972d-41a7f81df692\0ada757b-c770-4eb9-972d-41a7f81df692-1.webp,PROCESSED,600,600,37.83,Outer padding removed; artwork rectangle preserved.
+0ecd0c74-dab8-41cb-b20b-3828a1a9c9ed\0ecd0c74-dab8-41cb-b20b-3828a1a9c9ed-1.webp,0ecd0c74-dab8-41cb-b20b-3828a1a9c9ed\0ecd0c74-dab8-41cb-b20b-3828a1a9c9ed-1.webp,PROCESSED,600,600,44.3,Outer padding removed; artwork rectangle preserved.
+10a115bd-5ab1-4347-98bc-94078358f713\10a115bd-5ab1-4347-98bc-94078358f713-1.webp,10a115bd-5ab1-4347-98bc-94078358f713\10a115bd-5ab1-4347-98bc-94078358f713-1.webp,PROCESSED,800,800,45.99,Outer padding removed; artwork rectangle preserved.
+11b8dde8-3c03-4347-8881-fd0f838ffc43\11b8dde8-3c03-4347-8881-fd0f838ffc43-1.webp,11b8dde8-3c03-4347-8881-fd0f838ffc43\11b8dde8-3c03-4347-8881-fd0f838ffc43-1.webp,PROCESSED,939,939,38.23,Outer padding removed; artwork rectangle preserved.
+12d59a1a-1104-4751-ba58-580c78089166\12d59a1a-1104-4751-ba58-580c78089166-1.webp,12d59a1a-1104-4751-ba58-580c78089166\12d59a1a-1104-4751-ba58-580c78089166-1.webp,REVIEW,741,1200,0.0,No clear opposing white margins; kept original.
+138ae57f-54e2-4b55-9ea1-2f9c03e2e7fe\138ae57f-54e2-4b55-9ea1-2f9c03e2e7fe-1.webp,138ae57f-54e2-4b55-9ea1-2f9c03e2e7fe\138ae57f-54e2-4b55-9ea1-2f9c03e2e7fe-1.webp,PROCESSED,1200,1200,38.17,Outer padding removed; artwork rectangle preserved.
+1463aae1-2bf4-4dab-bded-a8cbf3bfd283\1463aae1-2bf4-4dab-bded-a8cbf3bfd283-1.webp,1463aae1-2bf4-4dab-bded-a8cbf3bfd283\1463aae1-2bf4-4dab-bded-a8cbf3bfd283-1.webp,ALREADY_TRANSPARENT,800,800,0.0,Existing transparency preserved.
+17f02d26-9684-47d7-b101-7e4166393144\17f02d26-9684-47d7-b101-7e4166393144-1.webp,17f02d26-9684-47d7-b101-7e4166393144\17f02d26-9684-47d7-b101-7e4166393144-1.webp,PROCESSED,900,900,37.89,Outer padding removed; artwork rectangle preserved.
+21697114-577f-47b3-a333-2609179850a9\21697114-577f-47b3-a333-2609179850a9-1.webp,21697114-577f-47b3-a333-2609179850a9\21697114-577f-47b3-a333-2609179850a9-1.webp,REVIEW,617,1000,0.0,No clear opposing white margins; kept original.
+2b4aeb87-c85d-4898-ab38-4e2fda626fdb\2b4aeb87-c85d-4898-ab38-4e2fda626fdb-1.webp,2b4aeb87-c85d-4898-ab38-4e2fda626fdb\2b4aeb87-c85d-4898-ab38-4e2fda626fdb-1.webp,PROCESSED,720,720,37.78,Outer padding removed; artwork rectangle preserved.
+2f85eb4a-f49f-49d6-bd18-6de2522b8953\2f85eb4a-f49f-49d6-bd18-6de2522b8953-1.webp,2f85eb4a-f49f-49d6-bd18-6de2522b8953\2f85eb4a-f49f-49d6-bd18-6de2522b8953-1.webp,REVIEW,336,384,0.0,No clear opposing white margins; kept original.
+370px-Legends_Arceus_JP_boxart.png,370px-Legends_Arceus_JP_boxart.png,ALREADY_TRANSPARENT,370,599,0.0,Existing transparency preserved.
+370px-Lets_Go_Eevee_JP_boxart.png,370px-Lets_Go_Eevee_JP_boxart.png,ALREADY_TRANSPARENT,370,599,0.0,Existing transparency preserved.
+370px-Lets_Go_Pikachu_JP_boxart.png,370px-Lets_Go_Pikachu_JP_boxart.png,ALREADY_TRANSPARENT,370,599,0.0,Existing transparency preserved.
+370px-Scarlet_JP_boxart.png,370px-Scarlet_JP_boxart.png,ALREADY_TRANSPARENT,370,600,0.0,Existing transparency preserved.
+370px-Shield_JP_boxart.png,370px-Shield_JP_boxart.png,ALREADY_TRANSPARENT,370,599,0.0,Existing transparency preserved.
+370px-Shining_Pearl_JP_boxart.png,370px-Shining_Pearl_JP_boxart.png,ALREADY_TRANSPARENT,370,599,0.0,Existing transparency preserved.
+370px-Sword_JP_boxart.png,370px-Sword_JP_boxart.png,ALREADY_TRANSPARENT,370,599,0.0,Existing transparency preserved.
+370px-Violet_JP_boxart.png,370px-Violet_JP_boxart.png,ALREADY_TRANSPARENT,370,600,0.0,Existing transparency preserved.
+371px-Brilliant_Diamond_JP_boxart.png,371px-Brilliant_Diamond_JP_boxart.png,ALREADY_TRANSPARENT,371,599,0.0,Existing transparency preserved.
+41663aaa-8cec-47da-93fb-d6c48c8c16bf\41663aaa-8cec-47da-93fb-d6c48c8c16bf-1.webp,41663aaa-8cec-47da-93fb-d6c48c8c16bf\41663aaa-8cec-47da-93fb-d6c48c8c16bf-1.webp,PROCESSED,1000,1000,40.42,Outer padding removed; artwork rectangle preserved.
+44c8cab8-54bc-46fc-be83-84075753e88a\44c8cab8-54bc-46fc-be83-84075753e88a-1.webp,44c8cab8-54bc-46fc-be83-84075753e88a\44c8cab8-54bc-46fc-be83-84075753e88a-1.webp,PROCESSED,1100,1100,46.48,Outer padding removed; artwork rectangle preserved.
+4582350660029\4582350660029-1.webp,4582350660029\4582350660029-1.webp,ALREADY_TRANSPARENT,1000,1000,0.0,Existing transparency preserved.
+467a7bc3-8022-44b3-b420-253182179387\467a7bc3-8022-44b3-b420-253182179387-1.webp,467a7bc3-8022-44b3-b420-253182179387\467a7bc3-8022-44b3-b420-253182179387-1.webp,PROCESSED,800,800,38.12,Outer padding removed; artwork rectangle preserved.
+4732baf8-664a-4ca1-9b6e-2f50e0d0d60c\4732baf8-664a-4ca1-9b6e-2f50e0d0d60c-1.webp,4732baf8-664a-4ca1-9b6e-2f50e0d0d60c\4732baf8-664a-4ca1-9b6e-2f50e0d0d60c-1.webp,PROCESSED,800,800,37.88,Outer padding removed; artwork rectangle preserved.
+4902370555189\4902370555189-1.webp,4902370555189\4902370555189-1.webp,REVIEW,1368,1368,0.0,No clear opposing white margins; kept original.
+4948872730785\4948872730785-1.webp,4948872730785\4948872730785-1.webp,REVIEW,1035,1200,0.0,No clear opposing white margins; kept original.
+4949776482015\4949776482015-1.webp,4949776482015\4949776482015-1.webp,ALREADY_TRANSPARENT,1024,1024,0.0,Existing transparency preserved.
+4988602160536\4988602160536-1.webp,4988602160536\4988602160536-1.webp,REVIEW,688,800,0.0,No clear opposing white margins; kept original.
+49d279d0-405b-4aba-bed5-4abccbf55cc8\49d279d0-405b-4aba-bed5-4abccbf55cc8-1.webp,49d279d0-405b-4aba-bed5-4abccbf55cc8\49d279d0-405b-4aba-bed5-4abccbf55cc8-1.webp,PROCESSED,900,900,43.36,Outer padding removed; artwork rectangle preserved.
+5683d8f1-7f30-49d7-ae2b-2c112b50be64\5683d8f1-7f30-49d7-ae2b-2c112b50be64-1.webp,5683d8f1-7f30-49d7-ae2b-2c112b50be64\5683d8f1-7f30-49d7-ae2b-2c112b50be64-1.webp,PROCESSED,900,900,37.89,Outer padding removed; artwork rectangle preserved.
+5788384a-a18c-47c5-9b2b-6fdd3a8da19c\5788384a-a18c-47c5-9b2b-6fdd3a8da19c-1.webp,5788384a-a18c-47c5-9b2b-6fdd3a8da19c\5788384a-a18c-47c5-9b2b-6fdd3a8da19c-1.webp,PROCESSED,900,900,37.89,Outer padding removed; artwork rectangle preserved.
+579c3da5-1038-42db-990f-8f0ff3a44344\579c3da5-1038-42db-990f-8f0ff3a44344-1.webp,579c3da5-1038-42db-990f-8f0ff3a44344\579c3da5-1038-42db-990f-8f0ff3a44344-1.webp,PROCESSED,1000,1000,37.5,Outer padding removed; artwork rectangle preserved.
+5a2ab953-95cc-48cc-bb4f-c8a2d9ce6202\5a2ab953-95cc-48cc-bb4f-c8a2d9ce6202-1.webp,5a2ab953-95cc-48cc-bb4f-c8a2d9ce6202\5a2ab953-95cc-48cc-bb4f-c8a2d9ce6202-1.webp,PROCESSED,1129,1129,38.35,Outer padding removed; artwork rectangle preserved.
+600px-X_JP_boxart.png,600px-X_JP_boxart.png,PROCESSED,600,600,8.5,Outer padding removed; artwork rectangle preserved.
+625b0fff-3368-4c32-aead-f2a17633e671\625b0fff-3368-4c32-aead-f2a17633e671-1.webp,625b0fff-3368-4c32-aead-f2a17633e671\625b0fff-3368-4c32-aead-f2a17633e671-1.webp,PROCESSED,1000,1000,40.32,Outer padding removed; artwork rectangle preserved.
+656px-Alpha_Sapphire_JP_boxart.png,656px-Alpha_Sapphire_JP_boxart.png,ALREADY_TRANSPARENT,656,599,0.0,Existing transparency preserved.
+656px-Moon_JP_boxart.png,656px-Moon_JP_boxart.png,ALREADY_TRANSPARENT,656,599,0.0,Existing transparency preserved.
+656px-Omega_Ruby_JP_boxart.png,656px-Omega_Ruby_JP_boxart.png,ALREADY_TRANSPARENT,656,599,0.0,Existing transparency preserved.
+656px-Sun_JP_boxart.png,656px-Sun_JP_boxart.png,ALREADY_TRANSPARENT,656,599,0.0,Existing transparency preserved.
+6b6f3afe-01a6-48bd-8dd3-bde37e8f9601\6b6f3afe-01a6-48bd-8dd3-bde37e8f9601-1.webp,6b6f3afe-01a6-48bd-8dd3-bde37e8f9601\6b6f3afe-01a6-48bd-8dd3-bde37e8f9601-1.webp,PROCESSED,600,600,38.52,Outer padding removed; artwork rectangle preserved.
+6f8ab0d4-d8ca-4f45-82fe-c547e825c3db\6f8ab0d4-d8ca-4f45-82fe-c547e825c3db-1.webp,6f8ab0d4-d8ca-4f45-82fe-c547e825c3db\6f8ab0d4-d8ca-4f45-82fe-c547e825c3db-1.webp,PROCESSED,1024,1024,48.2,Outer padding removed; artwork rectangle preserved.
+753cd879-99bc-4b66-bf6f-a2f8ca46df1e\753cd879-99bc-4b66-bf6f-a2f8ca46df1e-1.webp,753cd879-99bc-4b66-bf6f-a2f8ca46df1e\753cd879-99bc-4b66-bf6f-a2f8ca46df1e-1.webp,PROCESSED,939,939,37.81,Outer padding removed; artwork rectangle preserved.
+76d61bdd-4f22-4aa7-aea5-018631bd9d87\76d61bdd-4f22-4aa7-aea5-018631bd9d87-1.webp,76d61bdd-4f22-4aa7-aea5-018631bd9d87\76d61bdd-4f22-4aa7-aea5-018631bd9d87-1.webp,PROCESSED,1000,1000,38.0,Outer padding removed; artwork rectangle preserved.
+77946f8e-c1f5-4a2c-b598-20f009a92144\77946f8e-c1f5-4a2c-b598-20f009a92144-1.webp,77946f8e-c1f5-4a2c-b598-20f009a92144\77946f8e-c1f5-4a2c-b598-20f009a92144-1.webp,REVIEW,617,1000,0.0,No clear opposing white margins; kept original.
+7afd6f79-7eb8-46d8-ae00-e6955be9b542\7afd6f79-7eb8-46d8-ae00-e6955be9b542-1.webp,7afd6f79-7eb8-46d8-ae00-e6955be9b542\7afd6f79-7eb8-46d8-ae00-e6955be9b542-1.webp,PROCESSED,967,967,39.5,Outer padding removed; artwork rectangle preserved.
+7b2b84ca-1bbb-468a-b2aa-c5e3fc22fc9b\7b2b84ca-1bbb-468a-b2aa-c5e3fc22fc9b-1.webp,7b2b84ca-1bbb-468a-b2aa-c5e3fc22fc9b\7b2b84ca-1bbb-468a-b2aa-c5e3fc22fc9b-1.webp,PROCESSED,766,1200,21.7,Outer padding removed; artwork rectangle preserved.
+7d05ffde-3a84-426e-b8dd-7628896d2932\7d05ffde-3a84-426e-b8dd-7628896d2932-1.webp,7d05ffde-3a84-426e-b8dd-7628896d2932\7d05ffde-3a84-426e-b8dd-7628896d2932-1.webp,PROCESSED,900,675,53.44,Outer padding removed; artwork rectangle preserved.
+7def268f-3fb3-4c19-815f-5056c51a373b\7def268f-3fb3-4c19-815f-5056c51a373b-1.webp,7def268f-3fb3-4c19-815f-5056c51a373b\7def268f-3fb3-4c19-815f-5056c51a373b-1.webp,PROCESSED,900,900,37.22,Outer padding removed; artwork rectangle preserved.
+8970136e-f7b8-448e-82f6-a4427afc13aa\8970136e-f7b8-448e-82f6-a4427afc13aa-1.webp,8970136e-f7b8-448e-82f6-a4427afc13aa\8970136e-f7b8-448e-82f6-a4427afc13aa-1.webp,PROCESSED,800,800,40.1,Outer padding removed; artwork rectangle preserved.
+8d3b9cff-bbc8-4ed5-8201-91664e424739\8d3b9cff-bbc8-4ed5-8201-91664e424739-1.webp,8d3b9cff-bbc8-4ed5-8201-91664e424739\8d3b9cff-bbc8-4ed5-8201-91664e424739-1.webp,REVIEW,960,960,0.0,No clear opposing white margins; kept original.
+8ea1ec3d-5252-4d27-98c2-367dff8043da\8ea1ec3d-5252-4d27-98c2-367dff8043da-1.webp,8ea1ec3d-5252-4d27-98c2-367dff8043da\8ea1ec3d-5252-4d27-98c2-367dff8043da-1.webp,PROCESSED,1000,1000,37.6,Outer padding removed; artwork rectangle preserved.
+91b4601d-e624-4efc-bbd2-822f63dfa882\91b4601d-e624-4efc-bbd2-822f63dfa882-1.webp,91b4601d-e624-4efc-bbd2-822f63dfa882\91b4601d-e624-4efc-bbd2-822f63dfa882-1.webp,PROCESSED,600,600,44.56,Outer padding removed; artwork rectangle preserved.
+97a6858d-0ce5-4566-854f-7c7f03a7e4e0\97a6858d-0ce5-4566-854f-7c7f03a7e4e0-1.webp,97a6858d-0ce5-4566-854f-7c7f03a7e4e0\97a6858d-0ce5-4566-854f-7c7f03a7e4e0-1.webp,PROCESSED,900,900,38.0,Outer padding removed; artwork rectangle preserved.
+97ba48a5-7ffd-4907-9790-48a81f50e724\97ba48a5-7ffd-4907-9790-48a81f50e724-1.webp,97ba48a5-7ffd-4907-9790-48a81f50e724\97ba48a5-7ffd-4907-9790-48a81f50e724-1.webp,PROCESSED,1200,1200,38.0,Outer padding removed; artwork rectangle preserved.
+9927c68b-2310-4d9e-a757-74bdde84adf3\9927c68b-2310-4d9e-a757-74bdde84adf3-1.webp,9927c68b-2310-4d9e-a757-74bdde84adf3\9927c68b-2310-4d9e-a757-74bdde84adf3-1.webp,PROCESSED,640,640,37.5,Outer padding removed; artwork rectangle preserved.
+99a88c54-5dab-4416-ae99-7b217a742dcd\99a88c54-5dab-4416-ae99-7b217a742dcd-1.webp,99a88c54-5dab-4416-ae99-7b217a742dcd\99a88c54-5dab-4416-ae99-7b217a742dcd-1.webp,ALREADY_TRANSPARENT,800,800,0.0,Existing transparency preserved.
+9a56539f-d11c-4d4f-8f5e-e8f1e2e5e4fd\9a56539f-d11c-4d4f-8f5e-e8f1e2e5e4fd-1.webp,9a56539f-d11c-4d4f-8f5e-e8f1e2e5e4fd\9a56539f-d11c-4d4f-8f5e-e8f1e2e5e4fd-1.webp,REVIEW,620,1004,0.0,No clear opposing white margins; kept original.
+a4ac0c64-ad4b-4639-9144-69e25f98d06c\a4ac0c64-ad4b-4639-9144-69e25f98d06c-1.webp,a4ac0c64-ad4b-4639-9144-69e25f98d06c\a4ac0c64-ad4b-4639-9144-69e25f98d06c-1.webp,PROCESSED,620,620,38.87,Outer padding removed; artwork rectangle preserved.
+ae597476-17e1-4bef-8967-e4beeb6867a9\ae597476-17e1-4bef-8967-e4beeb6867a9-1.webp,ae597476-17e1-4bef-8967-e4beeb6867a9\ae597476-17e1-4bef-8967-e4beeb6867a9-1.webp,PROCESSED,1000,1000,38.5,Outer padding removed; artwork rectangle preserved.
+b1a7fbf4-351f-4de0-9496-05d20023f042\b1a7fbf4-351f-4de0-9496-05d20023f042-1.webp,b1a7fbf4-351f-4de0-9496-05d20023f042\b1a7fbf4-351f-4de0-9496-05d20023f042-1.webp,PROCESSED,600,600,37.67,Outer padding removed; artwork rectangle preserved.
+b47b0792-dd67-4998-bd69-3bfe68044a57\b47b0792-dd67-4998-bd69-3bfe68044a57-1.webp,b47b0792-dd67-4998-bd69-3bfe68044a57\b47b0792-dd67-4998-bd69-3bfe68044a57-1.webp,PROCESSED,800,800,45.62,Outer padding removed; artwork rectangle preserved.
+b6eedcdf-8c65-45d9-b11d-652cc3cb50b1\b6eedcdf-8c65-45d9-b11d-652cc3cb50b1-1.webp,b6eedcdf-8c65-45d9-b11d-652cc3cb50b1\b6eedcdf-8c65-45d9-b11d-652cc3cb50b1-1.webp,PROCESSED,741,741,37.11,Outer padding removed; artwork rectangle preserved.
+b7c1127a-53be-4d94-a10d-d2d62b248f93\b7c1127a-53be-4d94-a10d-d2d62b248f93-1.webp,b7c1127a-53be-4d94-a10d-d2d62b248f93\b7c1127a-53be-4d94-a10d-d2d62b248f93-1.webp,PROCESSED,600,600,39.67,Outer padding removed; artwork rectangle preserved.
+b92692d3-ae5c-4db7-bf5e-b508c079200f\b92692d3-ae5c-4db7-bf5e-b508c079200f-1.webp,b92692d3-ae5c-4db7-bf5e-b508c079200f\b92692d3-ae5c-4db7-bf5e-b508c079200f-1.webp,PROCESSED,1000,1000,37.8,Outer padding removed; artwork rectangle preserved.
+bad2b806-f1bb-4bc6-adfb-21b67df63200\bad2b806-f1bb-4bc6-adfb-21b67df63200-1.webp,bad2b806-f1bb-4bc6-adfb-21b67df63200\bad2b806-f1bb-4bc6-adfb-21b67df63200-1.webp,PROCESSED,1200,1200,38.08,Outer padding removed; artwork rectangle preserved.
+bfd55715-09f5-48ea-9927-b68614fe702c\bfd55715-09f5-48ea-9927-b68614fe702c-1.webp,bfd55715-09f5-48ea-9927-b68614fe702c\bfd55715-09f5-48ea-9927-b68614fe702c-1.webp,PROCESSED,900,900,37.33,Outer padding removed; artwork rectangle preserved.
+c3a2d36f-6c11-46ae-aa97-dc62f563c73b\c3a2d36f-6c11-46ae-aa97-dc62f563c73b-1.webp,c3a2d36f-6c11-46ae-aa97-dc62f563c73b\c3a2d36f-6c11-46ae-aa97-dc62f563c73b-1.webp,PROCESSED,800,800,38.0,Outer padding removed; artwork rectangle preserved.
+cae36492-1cce-4ba6-8667-92731362287b\cae36492-1cce-4ba6-8667-92731362287b-1.webp,cae36492-1cce-4ba6-8667-92731362287b\cae36492-1cce-4ba6-8667-92731362287b-1.webp,REVIEW,741,1200,0.0,No clear opposing white margins; kept original.
+cc1066d6-ae07-4e86-9a3b-200fa1919f25\cc1066d6-ae07-4e86-9a3b-200fa1919f25-1.webp,cc1066d6-ae07-4e86-9a3b-200fa1919f25\cc1066d6-ae07-4e86-9a3b-200fa1919f25-1.webp,PROCESSED,1200,1200,38.17,Outer padding removed; artwork rectangle preserved.
+d374cb9f-3edd-42e8-a329-011575d5c605\d374cb9f-3edd-42e8-a329-011575d5c605-1.webp,d374cb9f-3edd-42e8-a329-011575d5c605\d374cb9f-3edd-42e8-a329-011575d5c605-1.webp,PROCESSED,800,800,37.88,Outer padding removed; artwork rectangle preserved.
+d605dc5b-a4b0-4bc4-ac8d-5d7b582a9d76\d605dc5b-a4b0-4bc4-ac8d-5d7b582a9d76-1.webp,d605dc5b-a4b0-4bc4-ac8d-5d7b582a9d76\d605dc5b-a4b0-4bc4-ac8d-5d7b582a9d76-1.webp,PROCESSED,1000,1000,40.1,Outer padding removed; artwork rectangle preserved.
+d8fb85e8-4de3-4552-8fd8-27b0a77c2595\d8fb85e8-4de3-4552-8fd8-27b0a77c2595-1.webp,d8fb85e8-4de3-4552-8fd8-27b0a77c2595\d8fb85e8-4de3-4552-8fd8-27b0a77c2595-1.webp,PROCESSED,1200,1200,37.67,Outer padding removed; artwork rectangle preserved.
+dc19ebf3-9b38-4193-9305-ba477245c403\dc19ebf3-9b38-4193-9305-ba477245c403-1.webp,dc19ebf3-9b38-4193-9305-ba477245c403\dc19ebf3-9b38-4193-9305-ba477245c403-1.webp,REVIEW,620,1004,0.0,No clear opposing white margins; kept original.
+e0e5e6d6-0350-430e-8bf1-041df1520923\e0e5e6d6-0350-430e-8bf1-041df1520923-1.webp,e0e5e6d6-0350-430e-8bf1-041df1520923\e0e5e6d6-0350-430e-8bf1-041df1520923-1.webp,REVIEW,739,1200,0.0,No clear opposing white margins; kept original.
+e3e24cc3-b366-4353-b22a-d9dcb59ad62a\e3e24cc3-b366-4353-b22a-d9dcb59ad62a-1.webp,e3e24cc3-b366-4353-b22a-d9dcb59ad62a\e3e24cc3-b366-4353-b22a-d9dcb59ad62a-1.webp,PROCESSED,900,900,37.78,Outer padding removed; artwork rectangle preserved.
+e483fcb3-74d3-4f7b-af2a-23d4a2912df3\e483fcb3-74d3-4f7b-af2a-23d4a2912df3-1.webp,e483fcb3-74d3-4f7b-af2a-23d4a2912df3\e483fcb3-74d3-4f7b-af2a-23d4a2912df3-1.webp,PROCESSED,1200,1200,49.91,Outer padding removed; artwork rectangle preserved.
+e668e411-2935-43c0-b5f5-18d63cc724cf\e668e411-2935-43c0-b5f5-18d63cc724cf-1.webp,e668e411-2935-43c0-b5f5-18d63cc724cf\e668e411-2935-43c0-b5f5-18d63cc724cf-1.webp,PROCESSED,900,900,38.11,Outer padding removed; artwork rectangle preserved.
+e6cb3fae-2af8-43d0-96d9-128c84f4de68\e6cb3fae-2af8-43d0-96d9-128c84f4de68-1.webp,e6cb3fae-2af8-43d0-96d9-128c84f4de68\e6cb3fae-2af8-43d0-96d9-128c84f4de68-1.webp,PROCESSED,613,613,38.01,Outer padding removed; artwork rectangle preserved.
+e71c0969-3af9-423f-b494-ef25904db10f\e71c0969-3af9-423f-b494-ef25904db10f-1.webp,e71c0969-3af9-423f-b494-ef25904db10f\e71c0969-3af9-423f-b494-ef25904db10f-1.webp,PROCESSED,800,800,37.25,Outer padding removed; artwork rectangle preserved.
+e8e98e6e-fd2a-4506-bdf6-8c7db5994d1c\e8e98e6e-fd2a-4506-bdf6-8c7db5994d1c-1.webp,e8e98e6e-fd2a-4506-bdf6-8c7db5994d1c\e8e98e6e-fd2a-4506-bdf6-8c7db5994d1c-1.webp,PROCESSED,532,764,43.09,Outer padding removed; artwork rectangle preserved.
+ee949e27-dd08-4297-8d66-a20c791db580\ee949e27-dd08-4297-8d66-a20c791db580-1.webp,ee949e27-dd08-4297-8d66-a20c791db580\ee949e27-dd08-4297-8d66-a20c791db580-1.webp,PROCESSED,900,900,37.67,Outer padding removed; artwork rectangle preserved.
+f66f8a14-a0df-474d-8efb-4385c258a92d\f66f8a14-a0df-474d-8efb-4385c258a92d-1.webp,f66f8a14-a0df-474d-8efb-4385c258a92d\f66f8a14-a0df-474d-8efb-4385c258a92d-1.webp,PROCESSED,600,600,39.46,Outer padding removed; artwork rectangle preserved.
+f6ae6953-0427-4abe-839f-3cf0179bd051\f6ae6953-0427-4abe-839f-3cf0179bd051-1.webp,f6ae6953-0427-4abe-839f-3cf0179bd051\f6ae6953-0427-4abe-839f-3cf0179bd051-1.webp,PROCESSED,1200,1200,38.17,Outer padding removed; artwork rectangle preserved.
+f8ad149c-9bda-4ef6-a205-98a987668c73\f8ad149c-9bda-4ef6-a205-98a987668c73-1.webp,f8ad149c-9bda-4ef6-a205-98a987668c73\f8ad149c-9bda-4ef6-a205-98a987668c73-1.webp,PROCESSED,900,900,38.33,Outer padding removed; artwork rectangle preserved.
+FEDagdanEdition.png,FEDagdanEdition.png,REVIEW,679,382,0.0,No clear opposing white margins; kept original.
+fee0c344-0538-4d90-8959-26ddb3353e43\fee0c344-0538-4d90-8959-26ddb3353e43-1.webp,fee0c344-0538-4d90-8959-26ddb3353e43\fee0c344-0538-4d90-8959-26ddb3353e43-1.webp,PROCESSED,1004,1004,38.25,Outer padding removed; artwork rectangle preserved.
+MetroidDread\MetroidDread-1.webp,MetroidDread\MetroidDread-1.webp,REVIEW,686,1115,0.0,No clear opposing white margins; kept original.
+Paper Mario RPG.png,Paper Mario RPG.png,REVIEW,476,771,0.0,No clear opposing white margins; kept original.
+Pokemon ZA Switch.png,Pokemon ZA Switch.png,PROCESSED,1000,1000,56.47,Outer padding removed; artwork rectangle preserved.
+Super Mario RPG.png,Super Mario RPG.png,REVIEW,479,770,0.0,No clear opposing white margins; kept original.
+Ultra_Moon_JP_boxart.png,Ultra_Moon_JP_boxart.png,ALREADY_TRANSPARENT,475,434,0.0,Existing transparency preserved.
+Ultra_Sun_JP_boxart.png,Ultra_Sun_JP_boxart.png,ALREADY_TRANSPARENT,475,434,0.0,Existing transparency preserved.
+UNCSHOP0001\UNCSHOP0001-1.webp,UNCSHOP0001\UNCSHOP0001-1.webp,ALREADY_TRANSPARENT,800,800,0.0,Existing transparency preserved.
+UNCSHOP0003\UNCSHOP0003-1.webp,UNCSHOP0003\UNCSHOP0003-1.webp,REVIEW,1067,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0004\UNCSHOP0004-1.webp,UNCSHOP0004\UNCSHOP0004-1.webp,REVIEW,1063,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0005\UNCSHOP0005-1.webp,UNCSHOP0005\UNCSHOP0005-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0006\UNCSHOP0006-1.webp,UNCSHOP0006\UNCSHOP0006-1.webp,REVIEW,652,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0008\UNCSHOP0008-1.webp,UNCSHOP0008\UNCSHOP0008-1.webp,REVIEW,497,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0009\UNCSHOP0009-1.webp,UNCSHOP0009\UNCSHOP0009-1.webp,REVIEW,1069,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0010\UNCSHOP0010-1.webp,UNCSHOP0010\UNCSHOP0010-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0011\UNCSHOP0011-1.webp,UNCSHOP0011\UNCSHOP0011-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0012\UNCSHOP0012-1.webp,UNCSHOP0012\UNCSHOP0012-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0013\UNCSHOP0013-1.webp,UNCSHOP0013\UNCSHOP0013-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0014\UNCSHOP0014-1.webp,UNCSHOP0014\UNCSHOP0014-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0015\UNCSHOP0015-1.webp,UNCSHOP0015\UNCSHOP0015-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0016\UNCSHOP0016-1.webp,UNCSHOP0016\UNCSHOP0016-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0017\UNCSHOP0017-1.webp,UNCSHOP0017\UNCSHOP0017-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0018\UNCSHOP0018-1.webp,UNCSHOP0018\UNCSHOP0018-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0019\UNCSHOP0019-1.webp,UNCSHOP0019\UNCSHOP0019-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0020\UNCSHOP0020-1.webp,UNCSHOP0020\UNCSHOP0020-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0021\UNCSHOP0021-1.webp,UNCSHOP0021\UNCSHOP0021-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0023\UNCSHOP0023-1.webp,UNCSHOP0023\UNCSHOP0023-1.webp,REVIEW,492,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0024\UNCSHOP0024-1.webp,UNCSHOP0024\UNCSHOP0024-1.webp,PROCESSED,511,800,9.0,Outer padding removed; artwork rectangle preserved.
+UNCSHOP0025\UNCSHOP0025-1.webp,UNCSHOP0025\UNCSHOP0025-1.webp,REVIEW,492,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0026\UNCSHOP0026-1.webp,UNCSHOP0026\UNCSHOP0026-1.webp,REVIEW,679,382,0.0,No clear opposing white margins; kept original.
+UNCSHOP0027\UNCSHOP0027-1.webp,UNCSHOP0027\UNCSHOP0027-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0028\UNCSHOP0028-1.webp,UNCSHOP0028\UNCSHOP0028-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0029\UNCSHOP0029-1.webp,UNCSHOP0029\UNCSHOP0029-1.webp,REVIEW,491,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0030\UNCSHOP0030-1.webp,UNCSHOP0030\UNCSHOP0030-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0031\UNCSHOP0031-1.webp,UNCSHOP0031\UNCSHOP0031-1.webp,REVIEW,495,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0032\UNCSHOP0032-1.webp,UNCSHOP0032\UNCSHOP0032-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0033\UNCSHOP0033-1.webp,UNCSHOP0033\UNCSHOP0033-1.webp,REVIEW,1200,675,0.0,No clear opposing white margins; kept original.
+UNCSHOP0034\UNCSHOP0034-1.webp,UNCSHOP0034\UNCSHOP0034-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0036\UNCSHOP0036-1.webp,UNCSHOP0036\UNCSHOP0036-1.webp,REVIEW,458,741,0.0,No clear opposing white margins; kept original.
+UNCSHOP0037\UNCSHOP0037-1.webp,UNCSHOP0037\UNCSHOP0037-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0038\UNCSHOP0038-1.webp,UNCSHOP0038\UNCSHOP0038-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0039\UNCSHOP0039-1.webp,UNCSHOP0039\UNCSHOP0039-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0040\UNCSHOP0040-1.webp,UNCSHOP0040\UNCSHOP0040-1.webp,REVIEW,1200,675,0.0,No clear opposing white margins; kept original.
+UNCSHOP0041\UNCSHOP0041-1.webp,UNCSHOP0041\UNCSHOP0041-1.webp,REVIEW,1200,675,0.0,No clear opposing white margins; kept original.
+UNCSHOP0042\UNCSHOP0042-1.webp,UNCSHOP0042\UNCSHOP0042-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0044\UNCSHOP0044-1.webp,UNCSHOP0044\UNCSHOP0044-1.webp,REVIEW,1200,675,0.0,No clear opposing white margins; kept original.
+UNCSHOP0045\UNCSHOP0045-1.webp,UNCSHOP0045\UNCSHOP0045-1.webp,PROCESSED,800,800,20.5,Outer padding removed; artwork rectangle preserved.
+UNCSHOP0046\UNCSHOP0046-1.webp,UNCSHOP0046\UNCSHOP0046-1.webp,REVIEW,1200,675,0.0,No clear opposing white margins; kept original.
+UNCSHOP0047\UNCSHOP0047-1.webp,UNCSHOP0047\UNCSHOP0047-1.webp,REVIEW,1200,675,0.0,No clear opposing white margins; kept original.
+UNCSHOP0048\UNCSHOP0048-1.webp,UNCSHOP0048\UNCSHOP0048-1.webp,REVIEW,1200,675,0.0,No clear opposing white margins; kept original.
+UNCSHOP0049\UNCSHOP0049-1.webp,UNCSHOP0049\UNCSHOP0049-1.webp,REVIEW,633,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0050\UNCSHOP0050-1.webp,UNCSHOP0050\UNCSHOP0050-1.webp,REVIEW,626,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0051\UNCSHOP0051-1.webp,UNCSHOP0051\UNCSHOP0051-1.webp,REVIEW,631,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0052\UNCSHOP0052-1.webp,UNCSHOP0052\UNCSHOP0052-1.webp,PROCESSED,682,800,6.6,Outer padding removed; artwork rectangle preserved.
+UNCSHOP0053\UNCSHOP0053-1.webp,UNCSHOP0053\UNCSHOP0053-1.webp,REVIEW,654,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0054\UNCSHOP0054-1.webp,UNCSHOP0054\UNCSHOP0054-1.webp,REVIEW,626,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0055\UNCSHOP0055-1.webp,UNCSHOP0055\UNCSHOP0055-1.webp,PROCESSED,652,800,11.51,Outer padding removed; artwork rectangle preserved.
+UNCSHOP0056\UNCSHOP0056-1.webp,UNCSHOP0056\UNCSHOP0056-1.webp,REVIEW,624,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0057\UNCSHOP0057-1.webp,UNCSHOP0057\UNCSHOP0057-1.webp,REVIEW,633,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0058\UNCSHOP0058-1.webp,UNCSHOP0058\UNCSHOP0058-1.webp,REVIEW,639,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0059\UNCSHOP0059-1.webp,UNCSHOP0059\UNCSHOP0059-1.webp,REVIEW,652,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0060\UNCSHOP0060-1.webp,UNCSHOP0060\UNCSHOP0060-1.webp,REVIEW,639,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0061\UNCSHOP0061-1.webp,UNCSHOP0061\UNCSHOP0061-1.webp,REVIEW,627,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0062\UNCSHOP0062-1.webp,UNCSHOP0062\UNCSHOP0062-1.webp,REVIEW,639,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0063\UNCSHOP0063-1.webp,UNCSHOP0063\UNCSHOP0063-1.webp,REVIEW,618,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0064\UNCSHOP0064-1.webp,UNCSHOP0064\UNCSHOP0064-1.webp,PROCESSED,692,800,25.06,Outer padding removed; artwork rectangle preserved.
+UNCSHOP0065\UNCSHOP0065-1.webp,UNCSHOP0065\UNCSHOP0065-1.webp,REVIEW,631,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0066\UNCSHOP0066-1.webp,UNCSHOP0066\UNCSHOP0066-1.webp,PROCESSED,692,800,25.19,Outer padding removed; artwork rectangle preserved.
+UNCSHOP0067\UNCSHOP0067-1.webp,UNCSHOP0067\UNCSHOP0067-1.webp,PROCESSED,692,800,25.71,Outer padding removed; artwork rectangle preserved.
+UNCSHOP0068\UNCSHOP0068-1.webp,UNCSHOP0068\UNCSHOP0068-1.webp,REVIEW,650,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0069\UNCSHOP0069-1.webp,UNCSHOP0069\UNCSHOP0069-1.webp,REVIEW,630,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0070\UNCSHOP0070-1.webp,UNCSHOP0070\UNCSHOP0070-1.webp,PROCESSED,693,800,27.91,Outer padding removed; artwork rectangle preserved.
+UNCSHOP0071\UNCSHOP0071-1.webp,UNCSHOP0071\UNCSHOP0071-1.webp,PROCESSED,600,765,7.48,Outer padding removed; artwork rectangle preserved.
+UNCSHOP0072\UNCSHOP0072-1.webp,UNCSHOP0072\UNCSHOP0072-1.webp,REVIEW,639,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0073\UNCSHOP0073-1.webp,UNCSHOP0073\UNCSHOP0073-1.webp,REVIEW,627,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0074\UNCSHOP0074-1.webp,UNCSHOP0074\UNCSHOP0074-1.webp,REVIEW,630,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0075\UNCSHOP0075-1.webp,UNCSHOP0075\UNCSHOP0075-1.webp,REVIEW,629,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0076\UNCSHOP0076-1.webp,UNCSHOP0076\UNCSHOP0076-1.webp,REVIEW,622,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0077\UNCSHOP0077-1.webp,UNCSHOP0077\UNCSHOP0077-1.webp,REVIEW,630,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0078\UNCSHOP0078-1.webp,UNCSHOP0078\UNCSHOP0078-1.webp,REVIEW,626,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0079\UNCSHOP0079-1.webp,UNCSHOP0079\UNCSHOP0079-1.webp,PROCESSED,692,800,24.67,Outer padding removed; artwork rectangle preserved.
+UNCSHOP0080\UNCSHOP0080-1.webp,UNCSHOP0080\UNCSHOP0080-1.webp,REVIEW,639,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0081\UNCSHOP0081-1.webp,UNCSHOP0081\UNCSHOP0081-1.webp,REVIEW,1200,675,0.0,No clear opposing white margins; kept original.
+UNCSHOP0082\UNCSHOP0082-1.webp,UNCSHOP0082\UNCSHOP0082-1.webp,REVIEW,625,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0083\UNCSHOP0083-1.webp,UNCSHOP0083\UNCSHOP0083-1.webp,REVIEW,651,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0084\UNCSHOP0084-1.webp,UNCSHOP0084\UNCSHOP0084-1.webp,REVIEW,632,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0085\UNCSHOP0085-1.webp,UNCSHOP0085\UNCSHOP0085-1.webp,REVIEW,648,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0086\UNCSHOP0086-1.webp,UNCSHOP0086\UNCSHOP0086-1.webp,REVIEW,621,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0087\UNCSHOP0087-1.webp,UNCSHOP0087\UNCSHOP0087-1.webp,REVIEW,629,795,0.0,No clear opposing white margins; kept original.
+UNCSHOP0088\UNCSHOP0088-1.webp,UNCSHOP0088\UNCSHOP0088-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0089\UNCSHOP0089-1.webp,UNCSHOP0089\UNCSHOP0089-1.webp,REVIEW,492,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0090\UNCSHOP0090-1.webp,UNCSHOP0090\UNCSHOP0090-1.webp,REVIEW,1200,675,0.0,No clear opposing white margins; kept original.
+UNCSHOP0092\UNCSHOP0092-1.webp,UNCSHOP0092\UNCSHOP0092-1.webp,REVIEW,492,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0093\UNCSHOP0093-1.webp,UNCSHOP0093\UNCSHOP0093-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0095\UNCSHOP0095-1.webp,UNCSHOP0095\UNCSHOP0095-1.webp,REVIEW,426,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0096\UNCSHOP0096-1.webp,UNCSHOP0096\UNCSHOP0096-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0097\UNCSHOP0097-1.webp,UNCSHOP0097\UNCSHOP0097-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0098\UNCSHOP0098-1.webp,UNCSHOP0098\UNCSHOP0098-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0099\UNCSHOP0099-1.webp,UNCSHOP0099\UNCSHOP0099-1.webp,REVIEW,492,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0101\UNCSHOP0101-1.webp,UNCSHOP0101\UNCSHOP0101-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0102\UNCSHOP0102-1.webp,UNCSHOP0102\UNCSHOP0102-1.webp,REVIEW,526,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0103\UNCSHOP0103-1.webp,UNCSHOP0103\UNCSHOP0103-1.webp,REVIEW,1200,675,0.0,No clear opposing white margins; kept original.
+UNCSHOP0104\UNCSHOP0104-1.webp,UNCSHOP0104\UNCSHOP0104-1.webp,REVIEW,639,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0105\UNCSHOP0105-1.webp,UNCSHOP0105\UNCSHOP0105-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0106\UNCSHOP0106-1.webp,UNCSHOP0106\UNCSHOP0106-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0107\UNCSHOP0107-1.webp,UNCSHOP0107\UNCSHOP0107-1.webp,REVIEW,493,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0108\UNCSHOP0108-1.webp,UNCSHOP0108\UNCSHOP0108-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0109\UNCSHOP0109-1.webp,UNCSHOP0109\UNCSHOP0109-1.webp,REVIEW,501,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0110\UNCSHOP0110-1.webp,UNCSHOP0110\UNCSHOP0110-1.webp,REVIEW,800,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0111\UNCSHOP0111-1.webp,UNCSHOP0111\UNCSHOP0111-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0112\UNCSHOP0112-1.webp,UNCSHOP0112\UNCSHOP0112-1.webp,REVIEW,684,611,0.0,No clear opposing white margins; kept original.
+UNCSHOP0113\UNCSHOP0113-1.webp,UNCSHOP0113\UNCSHOP0113-1.webp,PROCESSED,687,487,43.85,Outer padding removed; artwork rectangle preserved.
+UNCSHOP0114\UNCSHOP0114-1.webp,UNCSHOP0114\UNCSHOP0114-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0115\UNCSHOP0115-1.webp,UNCSHOP0115\UNCSHOP0115-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0116\UNCSHOP0116-1.webp,UNCSHOP0116\UNCSHOP0116-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0117\UNCSHOP0117-1.webp,UNCSHOP0117\UNCSHOP0117-1.webp,REVIEW,500,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0118\UNCSHOP0118-1.webp,UNCSHOP0118\UNCSHOP0118-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0119\UNCSHOP0119-1.webp,UNCSHOP0119\UNCSHOP0119-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0120\UNCSHOP0120-1.webp,UNCSHOP0120\UNCSHOP0120-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0121\UNCSHOP0121-1.webp,UNCSHOP0121\UNCSHOP0121-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0122\UNCSHOP0122-1.webp,UNCSHOP0122\UNCSHOP0122-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0124\UNCSHOP0124-1.webp,UNCSHOP0124\UNCSHOP0124-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0125\UNCSHOP0125-1.webp,UNCSHOP0125\UNCSHOP0125-1.webp,REVIEW,487,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0126\UNCSHOP0126-1.webp,UNCSHOP0126\UNCSHOP0126-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0127\UNCSHOP0127-1.webp,UNCSHOP0127\UNCSHOP0127-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0128\UNCSHOP0128-1.webp,UNCSHOP0128\UNCSHOP0128-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0129\UNCSHOP0129-1.webp,UNCSHOP0129\UNCSHOP0129-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0130\UNCSHOP0130-1.webp,UNCSHOP0130\UNCSHOP0130-1.webp,REVIEW,502,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0131\UNCSHOP0131-1.webp,UNCSHOP0131\UNCSHOP0131-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0132\UNCSHOP0132-1.webp,UNCSHOP0132\UNCSHOP0132-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0133\UNCSHOP0133-1.webp,UNCSHOP0133\UNCSHOP0133-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0134\UNCSHOP0134-1.webp,UNCSHOP0134\UNCSHOP0134-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0136\UNCSHOP0136-1.webp,UNCSHOP0136\UNCSHOP0136-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0137\UNCSHOP0137-1.webp,UNCSHOP0137\UNCSHOP0137-1.webp,REVIEW,1200,675,0.0,No clear opposing white margins; kept original.
+UNCSHOP0138\UNCSHOP0138-1.webp,UNCSHOP0138\UNCSHOP0138-1.webp,REVIEW,495,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0139\UNCSHOP0139-1.webp,UNCSHOP0139\UNCSHOP0139-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0140\UNCSHOP0140-1.webp,UNCSHOP0140\UNCSHOP0140-1.webp,REVIEW,1200,675,0.0,No clear opposing white margins; kept original.
+UNCSHOP0141\UNCSHOP0141-1.webp,UNCSHOP0141\UNCSHOP0141-1.webp,REVIEW,1200,675,0.0,No clear opposing white margins; kept original.
+UNCSHOP0142\UNCSHOP0142-1.webp,UNCSHOP0142\UNCSHOP0142-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0143\UNCSHOP0143-1.webp,UNCSHOP0143\UNCSHOP0143-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0144\UNCSHOP0144-1.webp,UNCSHOP0144\UNCSHOP0144-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0145\UNCSHOP0145-1.webp,UNCSHOP0145\UNCSHOP0145-1.webp,REVIEW,492,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0146\UNCSHOP0146-1.webp,UNCSHOP0146\UNCSHOP0146-1.webp,REVIEW,495,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0147\UNCSHOP0147-1.webp,UNCSHOP0147\UNCSHOP0147-1.webp,REVIEW,1000,562,0.0,No clear opposing white margins; kept original.
+UNCSHOP0148\UNCSHOP0148-1.webp,UNCSHOP0148\UNCSHOP0148-1.webp,REVIEW,495,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0149\UNCSHOP0149-1.webp,UNCSHOP0149\UNCSHOP0149-1.webp,REVIEW,491,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0150\UNCSHOP0150-1.webp,UNCSHOP0150\UNCSHOP0150-1.webp,REVIEW,492,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0151\UNCSHOP0151-1.webp,UNCSHOP0151\UNCSHOP0151-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0152\UNCSHOP0152-1.webp,UNCSHOP0152\UNCSHOP0152-1.webp,REVIEW,500,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0153\UNCSHOP0153-1.webp,UNCSHOP0153\UNCSHOP0153-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0154\UNCSHOP0154-1.webp,UNCSHOP0154\UNCSHOP0154-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0155\UNCSHOP0155-1.webp,UNCSHOP0155\UNCSHOP0155-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0157\UNCSHOP0157-1.webp,UNCSHOP0157\UNCSHOP0157-1.webp,REVIEW,604,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0158\UNCSHOP0158-1.webp,UNCSHOP0158\UNCSHOP0158-1.webp,REVIEW,604,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0159\UNCSHOP0159-1.webp,UNCSHOP0159\UNCSHOP0159-1.webp,REVIEW,603,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0160\UNCSHOP0160-1.webp,UNCSHOP0160\UNCSHOP0160-1.webp,REVIEW,1067,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0161\UNCSHOP0161-1.webp,UNCSHOP0161\UNCSHOP0161-1.webp,REVIEW,1070,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0162\UNCSHOP0162-1.webp,UNCSHOP0162\UNCSHOP0162-1.webp,REVIEW,593,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0163\UNCSHOP0163-1.webp,UNCSHOP0163\UNCSHOP0163-1.webp,REVIEW,487,663,0.0,No clear opposing white margins; kept original.
+UNCSHOP0164\UNCSHOP0164-1.webp,UNCSHOP0164\UNCSHOP0164-1.webp,REVIEW,370,502,0.0,No clear opposing white margins; kept original.
+UNCSHOP0165\UNCSHOP0165-1.webp,UNCSHOP0165\UNCSHOP0165-1.webp,REVIEW,368,658,0.0,No clear opposing white margins; kept original.
+UNCSHOP0166\UNCSHOP0166-1.webp,UNCSHOP0166\UNCSHOP0166-1.webp,REVIEW,1064,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0167\UNCSHOP0167-1.webp,UNCSHOP0167\UNCSHOP0167-1.webp,REVIEW,604,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0168\UNCSHOP0168-1.webp,UNCSHOP0168\UNCSHOP0168-1.webp,REVIEW,893,667,0.0,No clear opposing white margins; kept original.
+UNCSHOP0169\UNCSHOP0169-1.webp,UNCSHOP0169\UNCSHOP0169-1.webp,REVIEW,483,662,0.0,No clear opposing white margins; kept original.
+UNCSHOP0170\UNCSHOP0170-1.webp,UNCSHOP0170\UNCSHOP0170-1.webp,REVIEW,522,701,0.0,No clear opposing white margins; kept original.
+UNCSHOP0172\UNCSHOP0172-1.webp,UNCSHOP0172\UNCSHOP0172-1.webp,REVIEW,885,650,0.0,No clear opposing white margins; kept original.
+UNCSHOP0173\UNCSHOP0173-1.webp,UNCSHOP0173\UNCSHOP0173-1.webp,REVIEW,882,660,0.0,No clear opposing white margins; kept original.
+UNCSHOP0174\UNCSHOP0174-1.webp,UNCSHOP0174\UNCSHOP0174-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0175\UNCSHOP0175-1.webp,UNCSHOP0175\UNCSHOP0175-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0176\UNCSHOP0176-1.webp,UNCSHOP0176\UNCSHOP0176-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0177\UNCSHOP0177-1.webp,UNCSHOP0177\UNCSHOP0177-1.webp,REVIEW,602,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0178\UNCSHOP0178-1.webp,UNCSHOP0178\UNCSHOP0178-1.webp,REVIEW,602,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0179\UNCSHOP0179-1.webp,UNCSHOP0179\UNCSHOP0179-1.webp,REVIEW,498,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0180\UNCSHOP0180-1.webp,UNCSHOP0180\UNCSHOP0180-1.webp,ALREADY_TRANSPARENT,800,800,0.0,Existing transparency preserved.
+UNCSHOP0183\UNCSHOP0183-1.webp,UNCSHOP0183\UNCSHOP0183-1.webp,REVIEW,1200,675,0.0,No clear opposing white margins; kept original.
+Y_JP_boxart.png,Y_JP_boxart.png,PROCESSED,1280,1280,8.52,Outer padding removed; artwork rectangle preserved.
+Zelda Links Switch.png,Zelda Links Switch.png,REVIEW,483,774,0.0,No clear opposing white margins; kept original.
+Zelda Skyward Switch.png,Zelda Skyward Switch.png,REVIEW,279,453,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\hubble_deep_field.jpg,.venv\Lib\site-packages\skimage\data\hubble_deep_field.webp,REVIEW,1000,872,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\multipage.tif,,FAILED,,,,"Animated or multi-page image; original preserved, no output."
+.venv\Lib\site-packages\skimage\data\multipage_rgb.tif,,FAILED,,,,cannot identify image file 'C:\\Users\\funki\\Documents\\GitHub\\ImporterUncImages\\.venv\\Lib\\site-packages\\skimage\\data\\multipage_rgb.tif'
+.venv\Lib\site-packages\skimage\data\no_time_for_that_tiny.gif,,FAILED,,,,"Animated or multi-page image; original preserved, no output."
+.venv\Lib\site-packages\skimage\data\retina.jpg,.venv\Lib\site-packages\skimage\data\retina.webp,REVIEW,1411,1411,0.0,No clear opposing white margins; kept original.
+.venv\Lib\site-packages\skimage\data\rocket.jpg,.venv\Lib\site-packages\skimage\data\rocket.webp,REVIEW,640,427,0.0,No clear opposing white margins; kept original.
+614bwuEuonL._AC_SX679_.jpg,614bwuEuonL._AC_SX679_.webp,REVIEW,679,382,0.0,No clear opposing white margins; kept original.
+71uJZpmMtDL._AC_SY741_.jpg,71uJZpmMtDL._AC_SY741_.webp,REVIEW,458,741,0.0,No clear opposing white margins; kept original.
+AstralChain\AstralChain-1.jpg,AstralChain\AstralChain-1.webp,REVIEW,926,1500,0.0,No clear opposing white margins; kept original.
+FE Dagdan Edition.jpg,FE Dagdan Edition.webp,REVIEW,679,382,0.0,No clear opposing white margins; kept original.
+FEDagdanEdition.jpg,FEDagdanEdition.webp,REVIEW,679,382,0.0,No clear opposing white margins; kept original.
+Pokemon_Legends_Z-A_Pack_Shot_Nintendo_Switch_2_Edition_EN-US_3f9bd3.avif,Pokemon_Legends_Z-A_Pack_Shot_Nintendo_Switch_2_Edition_EN-US_3f9bd3.webp,ALREADY_TRANSPARENT,1500,2429,0.0,Existing transparency preserved.
+S2 Starfox.jpg,S2 Starfox.webp,REVIEW,458,741,0.0,No clear opposing white margins; kept original.
+S2_Starfox.jpg,S2_Starfox.webp,REVIEW,458,741,0.0,No clear opposing white margins; kept original.
+Switch 1 Pokemon ZA.jpg,Switch 1 Pokemon ZA.webp,REVIEW,198,320,0.0,No clear opposing white margins; kept original.
+Switch 2 Kirby Air Ride.jpg,Switch 2 Kirby Air Ride.webp,REVIEW,198,320,0.0,No clear opposing white margins; kept original.
+Switch 2 Metroid Beyond.jpg,Switch 2 Metroid Beyond.webp,REVIEW,198,320,0.0,No clear opposing white margins; kept original.
+Switch 2 Pokopia.JPG,Switch 2 Pokopia.webp,REVIEW,475,765,0.0,No clear opposing white margins; kept original.
+Switch 2 Yoshi.jpg,Switch 2 Yoshi.webp,REVIEW,198,320,0.0,No clear opposing white margins; kept original.
+Switch 2 Zelda BOTW.jpg,Switch 2 Zelda BOTW.webp,REVIEW,198,320,0.0,No clear opposing white margins; kept original.
+Switch 2 Zelda TOTK.jpg,Switch 2 Zelda TOTK.webp,REVIEW,198,320,0.0,No clear opposing white margins; kept original.
+Switch SMB Wonder.jpg,Switch SMB Wonder.webp,REVIEW,198,320,0.0,No clear opposing white margins; kept original.
+Switck 2 DBB.jpg,Switck 2 DBB.webp,REVIEW,198,320,0.0,No clear opposing white margins; kept original.
+UNCSHOP0007\UNCSHOP0007-1.jpg,UNCSHOP0007\UNCSHOP0007-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0022\UNCSHOP0022-1.jpg,UNCSHOP0022\UNCSHOP0022-1.webp,REVIEW,679,382,0.0,No clear opposing white margins; kept original.
+UNCSHOP0035\UNCSHOP0035-1.jpg,UNCSHOP0035\UNCSHOP0035-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0043\UNCSHOP0043-1.jpg,UNCSHOP0043\UNCSHOP0043-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0094\UNCSHOP0094-1.jpg,UNCSHOP0094\UNCSHOP0094-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0100\UNCSHOP0100-1.jpg,UNCSHOP0100\UNCSHOP0100-1.webp,REVIEW,1200,675,0.0,No clear opposing white margins; kept original.
+UNCSHOP0123\UNCSHOP0123-1.jpg,UNCSHOP0123\UNCSHOP0123-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
+UNCSHOP0135\UNCSHOP0135-1.jpg,UNCSHOP0135\UNCSHOP0135-1.webp,REVIEW,494,800,0.0,No clear opposing white margins; kept original.
